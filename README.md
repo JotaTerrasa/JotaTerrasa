@@ -24,10 +24,9 @@ I work at the intersection of engineering, business and cloud—turning client r
 ## Featured work
 
 - **[CENtinela](https://github.com/JotaTerrasa/CENtinela)** — Traceable regulatory-intelligence portfolio case study for Chile’s power sector, with verified citations, LangGraph orchestration, RAG, multi-provider inference and token/cost observability. The **[public demo](https://centinela-regulatory.streamlit.app/?embed=true)** is a read-only historical replay.
-- **[VoiceClinic](https://github.com/JotaTerrasa/voiceclinic-local-agent)** — Local-first voice-agent prototype for appointment management with clinical guardrails, FastAPI, LangGraph, a LiveKit-ready adapter, Ollama and SIP experiments.
-- **[YouTube Channel RAG](https://github.com/JotaTerrasa/Youtube-Channel-Local-RAG)** — Local RAG prototype that ingests videos and channels, transcribes with Whisper, indexes in ChromaDB and answers with timestamped source links.
-- **[Film Subtitle Lab](https://github.com/JotaTerrasa/film-subtitle-lab)** — Team hackathon project for GPU-accelerated subtitle-timing repair using WhisperX or ElevenLabs word timestamps while preserving the original text when possible.
 - **[Toyota bZ4X image model](https://civitai.com/models/1308468/toyota-bz4x-fine-tuning)** — Independent fine-tuning and quantization experiment with kohya_ss, 101 images, 100 epochs and an RTX 4090. **[Dataset](https://huggingface.co/JotaTerrasa/BZ4X)**
+- **[VoiceClinic](https://github.com/JotaTerrasa/voiceclinic-local-agent)** — Local-first voice-agent prototype for appointment management with clinical guardrails, FastAPI, LangGraph, a LiveKit-ready adapter, Ollama and SIP experiments.
+- **[Film Subtitle Lab](https://github.com/JotaTerrasa/film-subtitle-lab)** — Team hackathon project for GPU-accelerated subtitle-timing repair using WhisperX or ElevenLabs word timestamps while preserving the original text when possible.
 
 ## Local AI workstation
 
