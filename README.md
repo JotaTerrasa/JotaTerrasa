@@ -29,6 +29,15 @@ I work at the intersection of engineering, business and cloud—turning client r
 - **[Film Subtitle Lab](https://github.com/JotaTerrasa/film-subtitle-lab)** — Team hackathon project for GPU-accelerated subtitle-timing repair using WhisperX or ElevenLabs word timestamps while preserving the original text when possible.
 - **[Toyota bZ4X image model](https://civitai.com/models/1308468/toyota-bz4x-fine-tuning)** — Independent fine-tuning and quantization experiment with kohya_ss, 101 images, 100 epochs and an RTX 4090. **[Dataset](https://huggingface.co/JotaTerrasa/BZ4X)**
 
+## Local AI workstation
+
+Hardware used for local diffusion fine-tuning and quantization experiments:
+
+- GPU: RTX 4090
+- CPU: Ryzen 9 5900XT
+- Memory: 128 GB DDR4
+- Motherboard: MSI MPG B550 GAMING PLUS
+
 ## Core stack
 
 Python · FastAPI · LangGraph · LangChain · LiveKit · RAG · ChromaDB · Docker · Ollama · GCP · Azure
