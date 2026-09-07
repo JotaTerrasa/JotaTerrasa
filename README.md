@@ -1,46 +1,58 @@
 # Jaime Terrasa
 
-**AI Solutions Engineer building applied GenAI systems across AI agents, RAG, Text-to-SQL and Voice AI.**
+**AI Solutions Engineer building production-minded AI agents, RAG and Voice AI.**
 
-I work at the intersection of engineering, business and cloud—turning client requirements into practical AI workflows and backend integrations. Based in Madrid, Spain.
+I turn client workflows into practical AI systems: clarifying the problem with
+stakeholders, connecting models to data and APIs, and designing for evaluation,
+traceability and operational handover. Based in Madrid, Spain.
 
 [LinkedIn](https://www.linkedin.com/in/jaimeterrasa/) · [CENtinela live demo](https://centinela-regulatory.streamlit.app/?embed=true) · [Hugging Face](https://huggingface.co/JotaTerrasa)
 
-## What I build
+## What I bring to AI Solutions / Forward Deployed teams
 
-- Agentic workflows and tool-using systems with explicit orchestration
-- Retrieval-Augmented Generation with traceable sources
-- Text-to-SQL solutions for business reporting
+- Technical discovery and solution design that connect business workflows, data
+  and backend systems
+- Agentic workflows with explicit orchestration, tool use and guardrails
+- RAG systems with source traceability and evaluation in mind
 - Voice AI across web, API and telephony-ready interfaces
-- Client-facing AI solutions, technical discovery and presales
+- Production foundations: observability, cost awareness, documentation and
+  handover
 
-## Selected impact
+## Selected public work
 
-- Delivered Text-to-SQL solutions for **3+ automotive clients**, improving reporting efficiency by **40%**.
-- Developed voice-agent solutions using LiveKit, LangGraph and backend APIs.
-- Led a four-person implementation of Custom GPT solutions for **3+ clients**.
-- Fine-tuned **10+ Flux models** and built **5+ ComfyUI workflows**.
+- **[CENtinela](https://github.com/JotaTerrasa/CENtinela)** — Traceable
+  regulatory-intelligence case study for Chile’s power sector. It combines
+  fixed LangGraph orchestration, RAG with verified citations, evaluation and
+  token/cost observability. The [public demo](https://centinela-regulatory.streamlit.app/?embed=true)
+  is a read-only historical replay.
+- **[VoiceClinic](https://github.com/JotaTerrasa/voiceclinic-local-agent)** —
+  Local-first appointment-management voice-agent prototype with clinical
+  guardrails, FastAPI, LangGraph, Ollama and a LiveKit-ready interface.
+- **[YouTube Channel RAG](https://github.com/JotaTerrasa/Youtube-Channel-Local-RAG)** —
+  Local pipeline that ingests YouTube videos, playlists or channels,
+  transcribes with Whisper, indexes in ChromaDB and answers with a
+  LangGraph/Ollama workflow using timestamped source links.
+- **[Film Subtitle Lab](https://github.com/JotaTerrasa/film-subtitle-lab)** —
+  Team hackathon project for GPU-accelerated subtitle-timing repair with
+  WhisperX or ElevenLabs word timestamps, FastAPI and Docker/CUDA.
 
-## Featured work
+## Selected professional experience
 
-- **[CENtinela](https://github.com/JotaTerrasa/CENtinela)** — Traceable regulatory-intelligence portfolio case study for Chile’s power sector, with verified citations, LangGraph orchestration, RAG, multi-provider inference and token/cost observability. The **[public demo](https://centinela-regulatory.streamlit.app/?embed=true)** is a read-only historical replay.
-- **[Toyota bZ4X image model](https://civitai.com/models/1308468/toyota-bz4x-fine-tuning)** — Independent fine-tuning and quantization experiment with kohya_ss, 101 images, 100 epochs and an RTX 4090. **[Dataset](https://huggingface.co/JotaTerrasa/BZ4X)**
-- **[VoiceClinic](https://github.com/JotaTerrasa/voiceclinic-local-agent)** — Local-first voice-agent prototype for appointment management with clinical guardrails, FastAPI, LangGraph, a LiveKit-ready adapter, Ollama and SIP experiments.
-- **[Film Subtitle Lab](https://github.com/JotaTerrasa/film-subtitle-lab)** — Team hackathon project for GPU-accelerated subtitle-timing repair using WhisperX or ElevenLabs word timestamps while preserving the original text when possible.
+Client outcomes are anonymised where needed for confidentiality.
 
-## Local AI workstation
-
-Hardware used for local diffusion fine-tuning and quantization experiments:
-
-- GPU: RTX 4090
-- CPU: Ryzen 9 5900XT
-- Memory: 128 GB DDR4
-- Motherboard: MSI MPG B550 GAMING PLUS
+- Delivered Text-to-SQL workflows for reporting across **3+ automotive
+  clients**, including an approximately **40% improvement in reporting
+  efficiency** in one engagement.
+- Led a four-person implementation of Custom GPT solutions for **3+ client
+  engagements**.
+- Built voice-agent solutions and backend integrations with LiveKit, LangGraph
+  and API services.
 
 ## Core stack
 
-Python · FastAPI · LangGraph · LangChain · LiveKit · RAG · ChromaDB · Docker · Ollama · GCP · Azure
+Python · FastAPI · LangGraph · LangChain · RAG · ChromaDB · Docker · LiveKit · Ollama · GCP · Azure
 
 ## Let’s connect
 
-I’m interested in AI Solutions and Applied AI work where strong engineering and client context both matter. The best place to reach me is [LinkedIn](https://www.linkedin.com/in/jaimeterrasa/).
+I enjoy applied-AI work where engineering quality and client context matter
+equally. Reach me on [LinkedIn](https://www.linkedin.com/in/jaimeterrasa/).
