@@ -6,7 +6,7 @@ I turn client workflows into practical AI systems: clarifying the problem with
 stakeholders, connecting models to data and APIs, and designing for evaluation,
 traceability and operational handover. Based in Madrid, Spain.
 
-[Portfolio](https://jaime-terrasa-ai.ia-legalitas.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/jaimeterrasa/) · [CENtinela live demo](https://centinela-regulatory.streamlit.app/?embed=true) · [Hugging Face](https://huggingface.co/JotaTerrasa)
+[LinkedIn](https://www.linkedin.com/in/jaimeterrasa/) · [CENtinela live demo](https://centinela-regulatory.streamlit.app/?embed=true) · [Hugging Face](https://huggingface.co/JotaTerrasa)
 
 ## What I bring to AI Solutions / Forward Deployed teams
 
