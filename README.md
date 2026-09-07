@@ -6,7 +6,7 @@ I turn client workflows into practical AI systems: clarifying the problem with
 stakeholders, connecting models to data and APIs, and designing for evaluation,
 traceability and operational handover. Based in Madrid, Spain.
 
-[LinkedIn](https://www.linkedin.com/in/jaimeterrasa/) · [CENtinela live demo](https://centinela-regulatory.streamlit.app/?embed=true) · [Hugging Face](https://huggingface.co/JotaTerrasa)
+[Portfolio](https://jaime-terrasa-ai.ia-legalitas.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/jaimeterrasa/) · [CENtinela live demo](https://centinela-regulatory.streamlit.app/?embed=true) · [Hugging Face](https://huggingface.co/JotaTerrasa)
 
 ## What I bring to AI Solutions / Forward Deployed teams
 
@@ -35,6 +35,12 @@ traceability and operational handover. Based in Madrid, Spain.
 - **[Film Subtitle Lab](https://github.com/JotaTerrasa/film-subtitle-lab)** —
   Team hackathon project for GPU-accelerated subtitle-timing repair with
   WhisperX or ElevenLabs word timestamps, FastAPI and Docker/CUDA.
+
+## Reuse policy
+
+Unless a repository includes an explicit `LICENSE`, its source is shared here
+for portfolio review and remains protected by standard copyright; all rights
+are reserved.
 
 ## Selected professional experience
 
