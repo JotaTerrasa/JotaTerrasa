@@ -1,10 +1,12 @@
 # Jaime Terrasa
 
-**AI Solutions Engineer building production-minded AI agents, RAG and Voice AI.**
+**AI Solutions Engineer at Contextual | Agentic AI, technical presales and Cloud & AI advisory.**
 
 I turn client workflows into practical AI systems: clarifying the problem with
 stakeholders, connecting models to data and APIs, and designing for evaluation,
-traceability and operational handover. Based in Madrid, Spain.
+traceability and operational handover. My work combines hands-on AI engineering
+with technical presales and client-facing advisory, including financial services.
+Based in Madrid, Spain.
 
 [LinkedIn](https://www.linkedin.com/in/jaimeterrasa/) · [CENtinela live demo](https://centinela-regulatory.streamlit.app/?embed=true) · [Hugging Face](https://huggingface.co/JotaTerrasa)
 
@@ -12,11 +14,15 @@ traceability and operational handover. Based in Madrid, Spain.
 
 - Technical discovery and solution design that connect business workflows, data
   and backend systems
+- Technical presales: qualifying AI use cases, shaping demos and proposals,
+  estimating delivery effort and defining success criteria
 - Agentic workflows with explicit orchestration, tool use and guardrails
 - RAG systems with source traceability and evaluation in mind
 - Voice AI across web, API and telephony-ready interfaces
 - Production foundations: observability, cost awareness, documentation and
   handover
+- Executive communication: translating technical findings into priorities and
+  next steps with CTOs and Heads of Systems and Architecture
 
 ## Selected public work
 
@@ -45,6 +51,23 @@ are reserved.
 ## Selected professional experience
 
 Client outcomes are anonymised where needed for confidentiality.
+
+### Contextual — AI Solutions Engineer
+
+**Selected engagement: Cloud & AI advisory for a banking client**
+
+- Provide external consulting through Contextual, assessing the Cloud/AI
+  ecosystem, infrastructure and consumption across **GCP and Azure**, including
+  dependencies, cost-attribution needs and optimisation opportunities.
+- Collaborate with Systems, Architecture and DevOps teams to define
+  observability, evaluation, traceability and operational handover requirements
+  for AI services.
+- Prepare executive proposals and scope AI use cases for Technology teams,
+  clarifying dependencies and success criteria.
+- Engage with the **CTO and Heads of Systems and Architecture** to present
+  findings, discuss priorities and define next steps.
+
+### Earlier delivery highlights
 
 - Delivered Text-to-SQL workflows for reporting across **3+ automotive
   clients**, including an approximately **40% improvement in reporting
